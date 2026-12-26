@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Aether",
+      "hasCanvas": false,
+      "bodyTextLen": 203,
+      "bodyTextHash": "20f9db5613b31f5ff573952a5dd5d00f21b1bd4fcab059b81eb115ed91a21022",
+      "bodyTextPrefix": "15:39 Sobota 26. Prosince Aplikace Cinema Tube Music Photos Brow",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Aether",
+      "hasCanvas": false,
+      "bodyTextLen": 203,
+      "bodyTextHash": "20f9db5613b31f5ff573952a5dd5d00f21b1bd4fcab059b81eb115ed91a21022",
+      "bodyTextPrefix": "15:39 Sobota 26. Prosince Aplikace Cinema Tube Music Photos Brow",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

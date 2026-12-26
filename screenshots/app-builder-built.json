@@ -1,0 +1,41 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Aether",
+      "hasCanvas": false,
+      "bodyTextLen": 203,
+      "bodyTextHash": "0ec661329a70d042e88ca485feb7d8fa02c93e18b3688f756870bd1f62d8b9af",
+      "bodyTextPrefix": "15:43 Sobota 26. Prosince Aplikace Cinema Tube Music Photos Brow",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Aether",
+      "hasCanvas": false,
+      "bodyTextLen": 203,
+      "bodyTextHash": "0ec661329a70d042e88ca485feb7d8fa02c93e18b3688f756870bd1f62d8b9af",
+      "bodyTextPrefix": "15:43 Sobota 26. Prosince Aplikace Cinema Tube Music Photos Brow",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: body text replaced (similar length, page start changed)",
+    "mobile: body text replaced (similar length, page start changed)"
+  ]
+}
